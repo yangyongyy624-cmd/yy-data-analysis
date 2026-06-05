@@ -1,4 +1,4 @@
-# Codex Plugin: Data Analytics
+# YY Data Analysis
 
 Data analysis plugin for [OpenAI Codex CLI](https://github.com/openai/codex). Provides three skills: data exploration, visualization, and statistical analysis.
 
@@ -10,33 +10,15 @@ Data analysis plugin for [OpenAI Codex CLI](https://github.com/openai/codex). Pr
 
 ## Install
 
-### Via Codex Desktop
-
-Open the plugin marketplace and search for "Data Analytics", then click Install.
-
 ### Manual install
 
 Clone this repo and point Codex to the local path:
 
 ```bash
-git clone https://github.com/<your-username>/codex-plugin-data-analytics.git
+git clone https://github.com/yangyongyy624-cmd/yy-data-analysis.git
 ```
 
-## Requirements
-
-```
-pandas>=2.0
-numpy>=1.24
-matplotlib>=3.7
-seaborn>=0.12
-plotly>=5.15
-scipy>=1.10
-statsmodels>=0.14
-openpyxl>=3.1
-tabulate>=0.9
-```
-
-Install with:
+### Requirements
 
 ```bash
 pip install pandas numpy matplotlib seaborn plotly scipy statsmodels openpyxl tabulate
@@ -61,7 +43,7 @@ Or ask for specific tasks:
 ## Project structure
 
 ```
-codex-plugin-data-analytics/
+yy-data-analysis/
 ├── .codex-plugin/
 │   └── plugin.json          # Plugin manifest
 ├── assets/

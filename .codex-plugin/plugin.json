@@ -1,9 +1,9 @@
 {
-  "name": "data-analytics",
+  "name": "yy-data-analysis",
   "version": "0.1.0",
   "description": "Analyze data, create visualizations, and generate insights using Python (pandas, matplotlib, seaborn, plotly).",
   "author": {
-    "name": "User"
+    "name": "YY"
   },
   "homepage": "",
   "repository": "",
@@ -18,10 +18,10 @@
   ],
   "skills": "./skills/",
   "interface": {
-    "displayName": "Data Analytics",
+    "displayName": "YY Data Analysis",
     "shortDescription": "Analyze data, create visualizations, and generate insights",
     "longDescription": "Data analysis workflows using pandas, matplotlib, seaborn, plotly, and scipy. Read CSV/Excel/JSON, clean data, run statistical tests, create publication-quality charts, and generate insight reports.",
-    "developerName": "Local",
+    "developerName": "YY",
     "category": "Research",
     "capabilities": [
       "Interactive",
