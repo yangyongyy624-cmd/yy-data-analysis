@@ -1,0 +1,38 @@
+{
+  "name": "data-analytics",
+  "version": "0.1.0",
+  "description": "Analyze data, create visualizations, and generate insights using Python (pandas, matplotlib, seaborn, plotly).",
+  "author": {
+    "name": "User"
+  },
+  "homepage": "",
+  "repository": "",
+  "license": "MIT",
+  "keywords": [
+    "data",
+    "analytics",
+    "visualization",
+    "pandas",
+    "matplotlib",
+    "statistics"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Data Analytics",
+    "shortDescription": "Analyze data, create visualizations, and generate insights",
+    "longDescription": "Data analysis workflows using pandas, matplotlib, seaborn, plotly, and scipy. Read CSV/Excel/JSON, clean data, run statistical tests, create publication-quality charts, and generate insight reports.",
+    "developerName": "Local",
+    "category": "Research",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Use data-analyst to explore and clean the data.",
+      "Use statistical-analysis to run appropriate statistical tests.",
+      "Use data-visualization to create charts and save them as image files."
+    ],
+    "brandColor": "#7C3AED"
+  }
+}
